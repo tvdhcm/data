@@ -1,6 +1,8 @@
-<div class="menu-dropdown"><details><summary>Top dự án mới</summary>
+<div class="menu-dropdown"><details><summary>Dự án BĐS mới</summary>
 <ul>
-	<li><a href="https://thegioriversidevn.com/the-gio-heights/" target="_blank" rel="noopener">The Gió Heights</a></li> 		
+	<li><a href="https://thegioriversidevn.com/the-gio-heights/" target="_blank" rel="noopener">The Gió Heights</a></li> 
+	<li><a href="https://qtopia.net.vn/" target="_blank" rel="noopener">Qtopia</a></li>
+	<li><a href="https://happyoneelitevanxuan.com/" target="_blank" rel="noopener">Happy One Elite</a></li>
  	<li><a href="https://theemeraldboulevards.com/" target="_blank" rel="noopener">The Emerald Boulevard</a></li> 	
  	<li><a href="http://greenskylinetbs.com.vn" target="_blank" rel="noopener">Green Skyline</a></li> 	
  	<li><a href="https://thebluestar.com.vn/" target="_blank" rel="noopener">The Blue Star</a></li>
@@ -13,7 +15,7 @@
 	<li><a href="https://thegioriversidevn.com/" target="_blank" rel="noopener">The Gió Riverside</a></li>
  	<li><a href="https://phudongskyone.com/" target="_blank" rel="noopener">Phú Đông Skyone</a></li>
  	<li><a href="https://canhothefelix.com.vn/" target="_blank" rel="noopener">The Felix</a></li>
-	<li><a href="https://canhottavio.com/" target="_blank" rel="noopener">TT AVIO</a></li>
+	<li><a href="https://canhottavio.com/" target="_blank" rel="noopener">TT Avio/a></li>
 	<li><a href="https://lapuraphatdat.com/" target="_blank" rel="noopener">La Pura</a></li>
  	<li><a href="https://emerald68.net/" target="_blank" rel="noopener">Emerald 68</a></li>
 	<li><a href="https://destino-centro.vn/" target="_blank" rel="noopener">Destino Centro</a></li>
