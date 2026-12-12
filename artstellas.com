@@ -7,6 +7,7 @@
  	<li><a href="http://greenskylinetbs.com.vn" target="_blank" rel="noopener">Green Skyline</a></li> 	
  	<li><a href="https://thebluestar.com.vn/" target="_blank" rel="noopener">The Blue Star</a></li>
  	<li><a href="https://lahome.vn/" target="_blank" rel="noopener">LA Home</a></li>
+	<li><a href="https://oneerakimoanh.com/" target="_blank" rel="noopener">One Era</a></li>
  	<li><a href="https://emeraldriverparks.com/" target="_blank" rel="noopener">Emerald River Park</a></li>
  	<li><a href="https://theemeraldgardenviews.com/" target="_blank" rel="noopener">The Emerald Garden View</a></li>
  	<li><a href="https://charmoracitysungroup.com.vn/" target="_blank" rel="noopener">Charmora City</a></li>
